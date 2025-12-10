@@ -109,7 +109,7 @@ Descrição: Persistência final e remoção de dosagens.
 ---
 
 ## Como o Controller se relaciona com o Frontend
-![url base](wiki/imgs/basemarshall00.png)
+![url base](https://github.com/dimassantos/test/blob/main/wiki/imgs/basemarshall00.png)
 - O Controller expõe os endpoints acima e delega a lógica ao Service correspondente.
 - No frontend, cada etapa do fluxo (wizard/steps) chama o endpoint apropriado para obter dados, realizar cálculos ou persistir resultados.
 - Exemplos de fluxo:
