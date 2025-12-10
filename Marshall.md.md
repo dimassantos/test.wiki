@@ -113,7 +113,9 @@ Descrição: Persistência final e remoção de dosagens.
 - O Controller expõe os endpoints acima e delega a lógica ao Service correspondente.
 - No frontend, cada etapa do fluxo (wizard/steps) chama o endpoint apropriado para obter dados, realizar cálculos ou persistir resultados.
 - Exemplos de fluxo:
+![url base](https://github.com/dimassantos/test/blob/main/wiki/imgs/basemarshall01.png)
   - Ao abrir a lista de dosagens, o frontend chama GET /all/:userId.
+![url base](https://github.com/dimassantos/test/blob/main/wiki/imgs/basemarshall.png)
   - Ao iniciar uma nova dosagem, o frontend valida com POST /verify-init/:userId, seleciona materiais com /material-selection e salva a seleção com /save-material-selection-step/:dosageId.
   - Em cada etapa subsequente (granulometria, binder, volumetria, etc.), o frontend usa os endpoints de cálculo e gravação listados acima.
 - O backend deve retornar respostas padronizadas (ex.: { success: boolean, data: any, errors?: [] }) para simplificar o tratamento no frontend.
