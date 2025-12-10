@@ -16,7 +16,3 @@ Breve instrução de uso
 1. Comece por esta página para entender a finalidade dos arquivos.  
 2. Consulte Marshall.md ou Superpave.md conforme o método que você está implementando/inspecionando.  
 3. Use Examples.md para testar endpoints via cURL ou adaptar para Postman/Insomnia.
-
-Se precisar, eu posso:
-- Comitar estes arquivos (WIKI/README.md, WIKI/Marshall.md, WIKI/Superpave.md, WIKI/Examples.md) diretamente na branch main do repositório — confirme que devo tentar escrever no repositório novamente, ou
-- Gerar uma collection Postman/Insomnia com os exemplos existentes.
